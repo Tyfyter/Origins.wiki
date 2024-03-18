@@ -1,6 +1,1 @@
-Welcome to the Origins wiki!
-Any luck editing the wiki on mobile, Chee?
-
-Test: this should make the bot send a message
-
-maybe this one?
+The Official Origins Wiki can be found [here](https://github.com/Tyfyter/OriginsWiki).
